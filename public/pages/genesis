@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--
+    ARTICLE TEMPLATE
+    To make a new page:
+      1. Copy this file into public/pages/ and give it a lowercase name with dashes,
+         e.g. public/pages/ion-engine.html
+      2. Replace everything in [square brackets].
+      3. Delete any sections you don't need (keep the order of the rest).
+      4. Remove the "noindex" line below.
+  -->
+  <meta name="robots" content="noindex">
+  <title>[Page Title] - Space Station Infinity Wiki</title>
+  <meta name="description" content="[One sentence describing the page, shown in Google results.]">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <article class="article">
+    <h1 class="page-title">[Page Title]</h1>
+    <p class="page-subtitle">From Space Station Infinity Wiki</p>
+
+    <!-- Optional notice. Use for stubs, outdated info, or removed content. Delete if not needed. -->
+    <div class="notice notice-stub">
+      <strong>This article is a stub.</strong> You can help the wiki by expanding it.
+    </div>
+
+    <div class="article-body">
+
+      <!-- ===== INFOBOX: the summary box on the right. Delete rows you don't need. ===== -->
+      <aside class="infobox">
+        <div class="infobox-title">[Page Title]</div>
+        <div class="infobox-image">
+          <!-- Replace with: <img src="../images/your-image.png" alt="[Page Title]"> -->
+          <div class="img-placeholder infobox-img-placeholder">Image</div>
+          <div class="infobox-caption">[Image caption]</div>
+        </div>
+        <table>
+          <tr><th colspan="2" class="infobox-section">General</th></tr>
+          <tr><th>Type</th><td><a href="modules.html">[Module type]</a></td></tr>
+          <tr><th>Cost</th><td>[Price]</td></tr>
+          <tr><th>Unlocked by</th><td><a href="research.html">[Research]</a></td></tr>
+          <tr><th>Size</th><td>[Size]</td></tr>
+          <tr><th colspan="2" class="infobox-section">Stats</th></tr>
+          <tr><th>Power</th><td>[+/- amount]</td></tr>
+          <tr><th>Crew capacity</th><td>[Number]</td></tr>
+          <tr><th>Storage</th><td>[Amount]</td></tr>
+          <tr><th colspan="2" class="infobox-section">History</th></tr>
+          <tr><th>Added in</th><td><a href="updates.html">[Update]</a></td></tr>
+        </table>
+      </aside>
+
+      <!-- ===== INTRO: 1–3 sentences. Bold the page name the first time it appears. ===== -->
+      <p>
+        The <strong>[Page Title]</strong> is a [type of thing] in Space Station Infinity that
+        [what it does]. It is unlocked by [how to unlock it].
+      </p>
+
+      <!-- ===== SECTIONS: use <h2> for sections and <h3> for sub-sections.
+           A "Contents" box is added automatically when there are 3 or more headings. ===== -->
+      <h2>Overview</h2>
+      <p>[A more detailed description of what this is and how it fits into the game.]</p>
+
+      <h2>Obtaining</h2>
+      <p>[How to unlock, buy or build it. Link related pages, e.g. <a href="research.html">Research</a>.]</p>
+
+      <h2>Usage</h2>
+      <p>[How to use it and what it's good for.]</p>
+      <h3>Tips</h3>
+      <ul>
+        <li>[Tip]</li>
+        <li>[Tip]</li>
+      </ul>
+
+      <h2>Stats</h2>
+      <!-- Use class="wikitable" for any data table. -->
+      <table class="wikitable">
+        <thead>
+          <tr><th>Level</th><th>Cost</th><th>Power</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>[1]</td><td>[Cost]</td><td>[Power]</td><td>[Notes]</td></tr>
+          <tr><td>[2]</td><td>[Cost]</td><td>[Power]</td><td>[Notes]</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <div class="img-placeholder">Image</div>
+          <figcaption>[Caption]</figcaption>
+        </figure>
+        <figure>
+          <div class="img-placeholder">Image</div>
+          <figcaption>[Caption]</figcaption>
+        </figure>
+      </div>
+
+      <h2>Trivia</h2>
+      <ul>
+        <li>[Interesting fact]</li>
+      </ul>
+
+      <h2>History</h2>
+      <table class="wikitable">
+        <thead><tr><th>Update</th><th>Changes</th></tr></thead>
+        <tbody>
+          <tr><td><a href="updates.html">[Update]</a></td><td>[Added / changed / fixed]</td></tr>
+        </tbody>
+      </table>
+
+      <h2>See also</h2>
+      <ul>
+        <li><a href="[related-page].html">[Related page]</a></li>
+      </ul>
+    </div>
+
+    <!-- ===== NAVBOX: links to related pages. Copy the same navbox onto every page it lists. ===== -->
+    <table class="navbox">
+      <tr><th colspan="2" class="navbox-title"><a href="modules.html">Modules</a></th></tr>
+      <tr>
+        <th class="navbox-group">Structural</th>
+        <td><a href="hubs.html">Hubs</a> &bull; <a href="nodes.html">Nodes</a> &bull; <a href="tubes.html">Tubes</a> &bull; <a href="trusses.html">Trusses</a> &bull; <a href="airlock.html">Airlock</a></td>
+      </tr>
+      <tr>
+        <th class="navbox-group">Power</th>
+        <td><a href="solar-arrays.html">Solar arrays</a> &bull; <a href="rtg.html">RTGs</a> &bull; <a href="nuclear-reactor.html">Reactors</a> &bull; <a href="power-storage.html">Power storage</a></td>
+      </tr>
+      <tr>
+        <th class="navbox-group">Propulsion</th>
+        <td><a href="ion-engine.html">Ion Engine</a> &bull; <a href="methalox-engine.html">Methalox Engine</a> &bull; <a href="hyperdrive.html">Hyperdrive</a> &bull; <a href="fuel-tanks.html">Fuel tanks</a></td>
+      </tr>
+      <tr>
+        <th class="navbox-group">Facilities</th>
+        <td><a href="habitation.html">Habitation</a> &bull; <a href="greenhouse.html">Greenhouse</a> &bull; <a href="research-module.html">Research</a> &bull; <a href="refinery.html">Refinery</a></td>
+      </tr>
+    </table>
+
+    <!-- ===== CATEGORIES ===== -->
+    <div class="catlinks">
+      Categories: <a href="modules.html">[Category]</a> &bull; <a href="power.html">[Category]</a>
+    </div>
+  </article>
+
+  <!-- Adds the logo, sidebar, tabs and footer. Must be the last thing in <body>. -->
+  <script src="../js/layout.js"></script>
+</body>
+</html>
