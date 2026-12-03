@@ -4,147 +4,270 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Space Station Infinity Wiki</title>
-  <meta name="description" content="The official wiki for Space Station Infinity, the Roblox space station building game.">
+  <meta name="description" content="The official wiki for Space Station Infinity, the Roblox space station building game. Written and maintained by the players.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <!-- All paths are relative so the site works on any domain or sub-path. -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
 
-  <!-- ===== Top bar ===== -->
-  <header class="topbar">
-    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">&#9776;</button>
-    <a class="brand" href="index.html">
-      <span class="brand-logo" aria-hidden="true">&#9737;</span>
-      <span class="brand-text">
-        <span class="brand-title">Space Station Infinity</span>
-        <span class="brand-sub">Official Wiki</span>
-      </span>
-    </a>
-    <form class="search" id="search-form" role="search">
-      <input type="search" id="search-input" placeholder="Search the wiki..." aria-label="Search the wiki">
-      <button type="submit" aria-label="Search">&#128269;</button>
-    </form>
-    <nav class="topbar-links" aria-label="External links">
-      <a href="https://www.roblox.com/games/4918537844" target="_blank" rel="noopener" class="btn btn-play">&#9654; Play</a>
-    </nav>
-  </header>
+  <div class="page">
+    <!-- ===== Left column: logo + sidebar ===== -->
+    <div class="left-column">
+      <a class="logo" href="index.html" title="Visit the main page">
+        <img src="images/logo.svg" alt="Space Station Infinity Wiki">
+      </a>
 
-  <div class="layout">
-    <!-- ===== Left sidebar ===== -->
-    <aside class="sidebar" id="sidebar" aria-label="Wiki navigation">
-      <nav>
-        <h2 class="sidebar-heading">Navigation</h2>
-        <ul>
-          <li><a href="index.html" class="active">Main Page</a></li>
-          <li><a href="#" class="new">Getting Started</a></li>
-          <li><a href="#" class="new">All Pages</a></li>
-          <li><a href="#" class="new">Random Page</a></li>
-        </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">&#9776; Menu</button>
 
-        <h2 class="sidebar-heading">The Game</h2>
-        <ul>
-          <li><a href="#" class="new">Modules</a></li>
-          <li><a href="#" class="new">Power</a></li>
-          <li><a href="#" class="new">Resources &amp; Materials</a></li>
-          <li><a href="#" class="new">Research</a></li>
-          <li><a href="#" class="new">Crew</a></li>
-          <li><a href="#" class="new">Locations</a></li>
-          <li><a href="#" class="new">Missions</a></li>
-          <li><a href="#" class="new">Game Mechanics</a></li>
-        </ul>
+      <nav class="sidebar" id="sidebar" aria-label="Wiki navigation">
+        <div class="portal">
+          <a class="btn-play" href="https://www.roblox.com/games/4918537844" target="_blank" rel="noopener">&#9654; Play on Roblox</a>
+          <ul>
+            <li><a href="index.html">Main page</a></li>
+            <li><a href="pages/recent-changes.html">Recent changes</a></li>
+            <li><a href="pages/all-pages.html">All pages</a></li>
+            <li><a href="pages/random.html">Random page</a></li>
+          </ul>
+        </div>
 
-        <h2 class="sidebar-heading">Community</h2>
-        <ul>
-          <li><a href="#" class="new">Updates</a></li>
-          <li><a href="#" class="new">Developers</a></li>
-          <li><a href="#" class="new">Contributing</a></li>
-        </ul>
+        <div class="portal">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="pages/modules.html">Modules</a></li>
+            <li><a href="pages/power.html">Power</a></li>
+            <li><a href="pages/materials.html">Materials</a></li>
+            <li><a href="pages/research.html">Research</a></li>
+            <li><a href="pages/crew.html">Crew</a></li>
+            <li><a href="pages/locations.html">Locations</a></li>
+            <li><a href="pages/missions.html">Missions</a></li>
+            <li><a href="pages/money.html">Money</a></li>
+          </ul>
+        </div>
+
+        <div class="portal">
+          <h3>Guides</h3>
+          <ul>
+            <li><a href="pages/getting-started.html">Getting started</a></li>
+            <li><a href="pages/station-building.html">Station building</a></li>
+            <li><a href="pages/power-guide.html">Power guide</a></li>
+            <li><a href="pages/making-money.html">Making money</a></li>
+          </ul>
+        </div>
+
+        <div class="portal">
+          <h3>Game</h3>
+          <ul>
+            <li><a href="pages/updates.html">Updates</a></li>
+            <li><a href="pages/events.html">Events</a></li>
+            <li><a href="pages/bugs.html">Known bugs</a></li>
+            <li><a href="pages/developers.html">Developers</a></li>
+          </ul>
+        </div>
+
+        <div class="portal">
+          <h3>How to help</h3>
+          <ul>
+            <li><a href="pages/contributing.html">Contributing</a></li>
+            <li><a href="pages/style-guide.html">Style guide</a></li>
+            <li><a href="pages/todo.html">To-do list</a></li>
+          </ul>
+        </div>
       </nav>
-    </aside>
+    </div>
 
-    <!-- ===== Main content ===== -->
-    <main class="content" id="content">
-      <div class="page-header">
-        <h1 class="page-title">Space Station Infinity Wiki</h1>
-        <div class="page-tabs" role="tablist" aria-label="Page views">
-          <span class="tab active">Read</span>
-          <span class="tab">Source</span>
-          <span class="tab">History</span>
+    <!-- ===== Right column: top bar, tabs, content ===== -->
+    <div class="right-column">
+      <header class="topbar">
+        <a href="https://www.roblox.com/games/4918537844" target="_blank" rel="noopener">Play the game</a>
+        <a href="pages/contributing.html">Help edit the wiki</a>
+      </header>
+
+      <div class="tabs-bar">
+        <div class="tabs tabs-left">
+          <span class="tab selected">Main Page</span>
+          <span class="tab">Discussion</span>
+        </div>
+        <div class="tabs tabs-right">
+          <span class="tab selected">Read</span>
+          <span class="tab">View source</span>
+          <span class="tab">View history</span>
+          <form class="search" id="search-form" role="search">
+            <input type="search" id="search-input" placeholder="Search Space Station Infinity Wiki" aria-label="Search the wiki">
+            <button type="submit" aria-label="Search">
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="12.5" y1="12.5" x2="18" y2="18" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+          </form>
         </div>
       </div>
 
-      <div class="page-body">
-        <div class="main-column">
-          <section class="welcome">
-            <h2>Welcome to the Space Station Infinity Wiki!</h2>
-            <p>
-              The official encyclopedia for <strong>Space Station Infinity</strong>, the Roblox game where you
-              build and customize your own space station, manage your crew and resources, and conduct research
-              as you explore the galaxy.
-            </p>
-            <p class="stats">
-              <span>Maintained by <strong>Bricks Everywhere Studios</strong></span>
-            </p>
-          </section>
+      <main class="content" id="content">
+        <p class="welcome">
+          Welcome to the <strong class="welcome-game">Space Station Infinity</strong> Wiki,
+          the official reference for the game, written and maintained by the players.
+        </p>
 
-          <section class="box">
-            <h2 class="box-title">Browse the Wiki</h2>
-            <div class="card-grid">
-              <a class="card" href="#"><span class="card-icon">&#129513;</span><span class="card-label">Modules</span></a>
-              <a class="card" href="#"><span class="card-icon">&#9889;</span><span class="card-label">Power</span></a>
-              <a class="card" href="#"><span class="card-icon">&#9935;</span><span class="card-label">Resources</span></a>
-              <a class="card" href="#"><span class="card-icon">&#128300;</span><span class="card-label">Research</span></a>
-              <a class="card" href="#"><span class="card-icon">&#129489;&#8205;&#128640;</span><span class="card-label">Crew</span></a>
-              <a class="card" href="#"><span class="card-icon">&#129680;</span><span class="card-label">Locations</span></a>
-              <a class="card" href="#"><span class="card-icon">&#128203;</span><span class="card-label">Missions</span></a>
-              <a class="card" href="#"><span class="card-icon">&#9881;</span><span class="card-label">Mechanics</span></a>
+        <div class="mp-grid">
+          <!-- Row 1: Latest update + News -->
+          <section class="mp-box mp-wide">
+            <h2 class="mp-head">Latest update</h2>
+            <div class="mp-body">
+              <div class="update-banner">
+                <span class="update-banner-title">Update Name</span>
+                <span class="update-banner-sub">Update banner image goes here</span>
+              </div>
+              <p class="update-name"><a href="pages/updates.html">Latest update</a></p>
+              <p class="muted"><em>Current version: x.x (date)</em></p>
+              <ul class="update-list">
+                <li>New module: <a href="pages/modules.html">Module name</a></li>
+                <li>New feature: <a href="pages/updates.html">Feature name</a></li>
+                <li>Balance changes and bug fixes</li>
+              </ul>
+              <p><a href="pages/updates.html"><em>Find out more...</em></a></p>
+
+              <table class="events">
+                <caption>Current Events</caption>
+                <tbody>
+                  <tr>
+                    <td class="event-img"><div class="img-placeholder">Event image</div></td>
+                    <td><a href="pages/events.html">Event name</a></td>
+                    <td>Start date &ndash; end date</td>
+                  </tr>
+                  <tr>
+                    <td class="event-img"><div class="img-placeholder">Event image</div></td>
+                    <td><a href="pages/events.html">Event name</a></td>
+                    <td>Start date &ndash; end date</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </section>
 
-          <section class="box">
-            <h2 class="box-title">New Players</h2>
-            <p>New to the game? These guides will help you get your first station into orbit.</p>
-            <ul>
-              <li><a href="#" class="new">Getting Started</a>: building your first modules</li>
-              <li><a href="#" class="new">Power</a>: keeping your station running</li>
-              <li><a href="#" class="new">Making Money</a>: earning credits to expand</li>
-            </ul>
+          <section class="mp-box">
+            <h2 class="mp-head">News &amp; updates</h2>
+            <div class="mp-body">
+              <p class="news-label">Game links</p>
+              <ul class="dot-list">
+                <li><a href="https://www.roblox.com/games/4918537844" target="_blank" rel="noopener" class="external">Roblox page</a> &bull; <a href="pages/updates.html">Patch notes</a></li>
+                <li><a href="pages/events.html">Events</a> &bull; <a href="pages/bugs.html">Known bugs</a></li>
+              </ul>
+              <p class="news-date">Date</p>
+              <ul class="dot-list"><li><a href="pages/updates.html">News item placeholder</a></li></ul>
+              <p class="news-date">Date</p>
+              <ul class="dot-list"><li><a href="pages/updates.html">News item placeholder</a></li></ul>
+              <p class="news-date">Date</p>
+              <ul class="dot-list"><li><a href="pages/updates.html">News item placeholder</a></li></ul>
+            </div>
           </section>
 
-          <section class="box">
-            <h2 class="box-title">Featured Article</h2>
-            <p class="placeholder">A featured article will be shown here.</p>
+          <!-- Row 2 -->
+          <section class="mp-box">
+            <h2 class="mp-head">Basics</h2>
+            <div class="mp-body">
+              <dl class="topic-list">
+                <dt><a href="pages/getting-started.html">Getting started</a></dt>
+                <dd><a href="pages/controls.html">Controls</a> &bull; <a href="pages/user-interface.html">User interface</a> &bull; <a href="pages/tips.html">Tips</a></dd>
+                <dt><a href="pages/your-station.html">Your station</a></dt>
+                <dd><a href="pages/station-building.html">Building</a> &bull; <a href="pages/attractiveness.html">Attractiveness</a> &bull; <a href="pages/storage.html">Storage</a></dd>
+                <dt><a href="pages/crew.html">Crew</a></dt>
+                <dd><a href="pages/scientists.html">Scientists</a> &bull; <a href="pages/tourists.html">Tourists</a> &bull; <a href="pages/life-support.html">Life support</a></dd>
+                <dt><a href="pages/glossary.html">Glossary</a></dt>
+              </dl>
+            </div>
+          </section>
+
+          <section class="mp-box">
+            <h2 class="mp-head">Modules</h2>
+            <div class="mp-body">
+              <dl class="topic-list">
+                <dt><a href="pages/structural-modules.html">Structural</a></dt>
+                <dd><a href="pages/hubs.html">Hubs</a> &bull; <a href="pages/nodes.html">Nodes</a> &bull; <a href="pages/tubes.html">Tubes</a> &bull; <a href="pages/trusses.html">Trusses</a> &bull; <a href="pages/airlock.html">Airlock</a></dd>
+                <dt><a href="pages/power.html">Power</a></dt>
+                <dd><a href="pages/solar-arrays.html">Solar arrays</a> &bull; <a href="pages/rtg.html">RTGs</a> &bull; <a href="pages/nuclear-reactor.html">Reactors</a> &bull; <a href="pages/power-storage.html">Storage</a></dd>
+                <dt><a href="pages/propulsion.html">Propulsion</a></dt>
+                <dd><a href="pages/ion-engine.html">Ion Engine</a> &bull; <a href="pages/methalox-engine.html">Methalox Engine</a> &bull; <a href="pages/hyperdrive.html">Hyperdrive</a> &bull; <a href="pages/fuel-tanks.html">Fuel tanks</a></dd>
+                <dt><a href="pages/facilities.html">Facilities</a></dt>
+                <dd><a href="pages/habitation.html">Habitation</a> &bull; <a href="pages/greenhouse.html">Greenhouse</a> &bull; <a href="pages/research-module.html">Research</a> &bull; <a href="pages/refinery.html">Refinery</a></dd>
+              </dl>
+            </div>
+          </section>
+
+          <section class="mp-box">
+            <h2 class="mp-head">Economy</h2>
+            <div class="mp-body">
+              <dl class="topic-list">
+                <dt><a href="pages/money.html">Money</a></dt>
+                <dd><a href="pages/making-money.html">Making money</a> &bull; <a href="pages/auction-house.html">Auction House</a></dd>
+                <dt><a href="pages/materials.html">Materials</a></dt>
+                <dd><a href="pages/materials.html#rarity">Rarity</a> &bull; <a href="pages/refining.html">Refining</a> &bull; <a href="pages/alloys.html">Alloys</a></dd>
+                <dt><a href="pages/mining.html">Mining</a></dt>
+                <dd><a href="pages/miner.html">Miner</a> &bull; <a href="pages/ore-storage.html">Ore storage</a></dd>
+                <dt><a href="pages/supplies.html">Supplies</a></dt>
+              </dl>
+            </div>
+          </section>
+
+          <!-- Row 3 -->
+          <section class="mp-box">
+            <h2 class="mp-head">Exploring the Galaxy</h2>
+            <div class="mp-body">
+              <dl class="topic-list">
+                <dt><a href="pages/locations.html">Locations</a></dt>
+                <dd><a href="pages/earth.html">Earth</a> &bull; <a href="pages/moon.html">Moon</a> &bull; <a href="pages/mars.html">Mars</a> &bull; <a href="pages/venus.html">Venus</a></dd>
+                <dd><a href="pages/mercury.html">Mercury</a> &bull; <a href="pages/ceres.html">Ceres</a> &bull; <a href="pages/jupiter.html">Jupiter</a> &bull; <a href="pages/interstellar-space.html">Interstellar space</a></dd>
+                <dt><a href="pages/missions.html">Missions</a></dt>
+                <dt><a href="pages/spacecraft.html">Spacecraft</a></dt>
+                <dd><a href="pages/space-shuttle.html">Space Shuttle</a> &bull; <a href="pages/cargo-ship.html">Cargo Ship</a></dd>
+                <dt><a href="pages/hazards.html">Hazards</a></dt>
+                <dd><a href="pages/solar-flares.html">Solar flares</a></dd>
+              </dl>
+            </div>
+          </section>
+
+          <section class="mp-box">
+            <h2 class="mp-head">Research &amp; Guides</h2>
+            <div class="mp-body">
+              <dl class="topic-list">
+                <dt><a href="pages/research.html">Research</a></dt>
+                <dd><a href="pages/research-tree.html">Research tree</a> &bull; <a href="pages/science-lab.html">Science Lab</a> &bull; <a href="pages/telescope.html">Telescope</a></dd>
+                <dt><a href="pages/guides.html">Guides</a></dt>
+                <dd><a href="pages/getting-started.html">Beginner's guide</a> &bull; <a href="pages/power-guide.html">Power guide</a></dd>
+                <dd><a href="pages/making-money.html">Making money</a> &bull; <a href="pages/station-layouts.html">Station layouts</a></dd>
+                <dt><a href="pages/lore.html">Lore</a></dt>
+                <dd><a href="pages/space-agencies.html">Space agencies</a></dd>
+              </dl>
+            </div>
+          </section>
+
+          <section class="mp-box">
+            <h2 class="mp-head">Wiki community</h2>
+            <div class="mp-body">
+              <p>This wiki is maintained by <strong>Bricks Everywhere Studios</strong> and the community.</p>
+              <dl class="topic-list">
+                <dt><a href="pages/community.html">Community portal</a></dt>
+                <dd><a href="pages/recent-changes.html">Recent changes</a> &bull; <a href="pages/all-pages.html">All pages</a></dd>
+                <dt><a href="pages/contributing.html">How to help</a></dt>
+                <dd><a href="pages/todo.html">Articles needing work</a> &bull; <a href="pages/style-guide.html">Style guide</a></dd>
+                <dt><a href="pages/developers.html">Developers</a></dt>
+                <dd><a href="https://www.roblox.com/games/4918537844" target="_blank" rel="noopener" class="external">Play on Roblox</a></dd>
+              </dl>
+            </div>
           </section>
         </div>
+      </main>
 
-        <!-- ===== Right column ===== -->
-        <aside class="side-column">
-          <section class="box box-play">
-            <h2 class="box-title">Play Now</h2>
-            <p>Space Station Infinity is free to play on Roblox.</p>
-            <a href="https://www.roblox.com/games/4918537844" target="_blank" rel="noopener" class="btn btn-play btn-block">&#9654; Play on Roblox</a>
-          </section>
-
-          <section class="box">
-            <h2 class="box-title">Latest Update</h2>
-            <p class="placeholder">Update notes will be shown here.</p>
-          </section>
-
-          <section class="box">
-            <h2 class="box-title">Help Out</h2>
-            <p>Spotted a mistake or missing info? Help us keep the wiki accurate.</p>
-            <a href="#" class="new">How to contribute</a>
-          </section>
-        </aside>
-      </div>
-    </main>
+      <footer class="footer">
+        <p>&copy; <span id="year"></span> Bricks Everywhere Studios. Space Station Infinity is a game on Roblox.</p>
+        <p class="footer-links">
+          <a href="pages/about.html">About this wiki</a>
+          <a href="pages/contributing.html">Contributing</a>
+          <a href="pages/disclaimers.html">Disclaimers</a>
+        </p>
+        <p class="footer-small">This wiki is not affiliated with Roblox Corporation.</p>
+      </footer>
+    </div>
   </div>
-
-  <footer class="footer">
-    <p>Space Station Infinity Wiki &middot; &copy; <span id="year"></span> Bricks Everywhere Studios</p>
-    <p class="footer-small">Space Station Infinity is a game on Roblox. This wiki is not affiliated with Roblox Corporation.</p>
-  </footer>
 
   <script src="js/main.js"></script>
 </body>
